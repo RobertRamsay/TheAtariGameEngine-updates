@@ -1,5 +1,5 @@
 {
-    "version": "0.1.10",
+    "version": "0.2.0",
     "url": "https://polytricity.itch.io/the-atari-game-engine",
-    "notes": "Your game is kept when you quit and opens again next time. Full screen (F10) has a way out: point at the rainbow mark and click the red X."
+    "notes": "Music on the 7800 and 400/800, message boxes, questions, variables, bosses with a health bar, and Find (Ctrl+F). Solid gates are fixed: build your cartridges again to get the fixes."
 }
