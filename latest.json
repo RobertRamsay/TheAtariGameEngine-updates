@@ -1,5 +1,5 @@
 {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "url": "https://polytricity.itch.io/the-atari-game-engine",
-    "notes": "Music on the 7800 and 400/800, message boxes, questions, variables, bosses with a health bar, and Find (Ctrl+F). Solid gates are fixed: build your cartridges again to get the fixes."
+    "notes": "New on the 400/800: save your game as a disk (.atr) that starts by itself (PLAY page, Save disk). Fixed: 400/800 cartridges now start on an Atari 800 too. Build your cartridge again to get the fix."
 }
